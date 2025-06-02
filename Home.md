@@ -1,5 +1,5 @@
 ## Overview
-The jwt-owasp-based-starter implements authentication mechanism that follows the **OWASP JWT Cheat Sheet** and provides **secure user authentication** using two **JSON Web Token (JWT)** and **cookie** session values.
+The [jwt-owasp-based-starter](https://github.com/Aligheri/jwt-owasp-based-starter) implements authentication mechanism that follows the **OWASP JWT Cheat Sheet** and provides **secure user authentication** using two **JSON Web Token (JWT)** and **cookie** session values.
 #### **Key Features:**
 -  **JWT-Based Authentication**: The system uses JSON Web Tokens (JWT) for secure user authentication, following the [OWASP JWT Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/JSON_Web_Token_for_Java_Cheat_Sheet.html) guidelines. 
 
