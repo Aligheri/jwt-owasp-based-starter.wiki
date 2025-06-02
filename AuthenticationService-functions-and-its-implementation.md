@@ -141,8 +141,6 @@ public abstract class DefaultAuthenticationService<
     }
 }
 ```
-# Security Component Migration
-
 ## Dependencies
 
 | Dependency | Purpose |
