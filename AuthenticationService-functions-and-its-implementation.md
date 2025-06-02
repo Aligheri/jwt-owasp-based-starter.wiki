@@ -40,7 +40,9 @@ public interface AuthenticationService<T extends AuthRequest, R extends AuthResp
     V logout(String jwtToken, HttpServletResponse response, String cookieName);
 }
 ```
-And it has its implementation - **DefaultAuthenticationService**
+
+***
+
 ```
 @RequiredArgsConstructor
 public abstract class DefaultAuthenticationService<
