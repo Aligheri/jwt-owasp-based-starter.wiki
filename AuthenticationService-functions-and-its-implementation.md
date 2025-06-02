@@ -139,7 +139,20 @@ public abstract class DefaultAuthenticationService<
     }
 }
 ```
+# Security Component Migration
 
+## Dependencies
+
+| Dependency | Purpose |
+|------------|---------|
+| AuthenticationManager | Authenticates user credentials (Spring Security) |
+| TokenCipher | Encrypts and decrypts JWTs |
+| TokenRevoker | Invalidates tokens during logout |
+| CookieProvider | Manages setting/deleting cookies (fingerprint) |
+| JwtTokenProvider | Generates JWT with user ID and fingerprint hash |
+| FingerprintUtils | Generates and hashes browser fingerprint |
+| ApplicationEventPublisher | Publishes login success events |
+| HttpServletResponse | Provides HTTP response object instances |
 
 
 
