@@ -8,6 +8,6 @@ Welcome to the jwt-owasp-based-starter wiki!
 
    *  [ActivationService](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/ActivationService-and-its-implementation)
 
-   *  [Validation Mechanism](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/Home/link)
+   *  [Validation Mechanism](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/Validation-mechanism)
 
    *  [TokenCiphering](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/Home/link)
