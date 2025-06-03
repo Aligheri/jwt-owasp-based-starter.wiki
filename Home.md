@@ -6,7 +6,7 @@
 
 ---
 
-###  [AuthService](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/AuthService)
+###  [AuthService](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/AuthenticationService-functions-and-its-implementation)
 
 - **[Registration](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/Registration)**
   - DTO structure for registration
