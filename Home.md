@@ -4,7 +4,7 @@ Welcome to the jwt-owasp-based-starter wiki!
 
    *  [How to configure](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/Home/link)
 
-   *  [AuthService](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/Home/link)
+   *  [AuthService](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/ActivationService-and-its-implementation)
 
    *  [ActivationService](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/Home/link)
 
