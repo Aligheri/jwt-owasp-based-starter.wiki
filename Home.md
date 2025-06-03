@@ -1,12 +1,12 @@
 # Welcome to the `jwt-owasp-based-starter` Wiki!
 
-## 🧭 Documentation Routing
+##  Documentation Routing
 
-### 🔧 [How to Configure?](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/How-to-Configure-%3F)
+###  [How to Configure?](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/How-to-Configure-%3F)
 
 ---
 
-### 🔐 [AuthService](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/AuthService)
+###  [AuthService](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/AuthService)
 
 - **[Registration](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/Registration)**
   - DTO structure for registration
@@ -24,7 +24,7 @@
 
 ---
 
-### 📧 [ActivationService](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/ActivationService)
+###  [ActivationService](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/ActivationService)
 
 - `generateActivationCode()`
 - `sendActivationEmail()`
@@ -33,7 +33,7 @@
 
 ---
 
-### 🛡️ [Validation Mechanism](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/Validation-mechanism)
+###  [Validation Mechanism](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/Validation-mechanism)
 
 - **`SecurityFilter`**
   - `validateToken()`
@@ -46,7 +46,7 @@
 
 ---
 
-### 🔑 [Token Ciphering](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/TokenCiphering)
+###  [Token Ciphering](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/TokenCiphering)
 
 - Token encryption and decoding logic used in login & validation
 
