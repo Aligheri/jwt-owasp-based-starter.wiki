@@ -1,1 +1,13 @@
 Welcome to the jwt-owasp-based-starter wiki!
+
+## Documentation routing 
+
+   *  [How to configure](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/Home/link)
+
+   *  [AuthService](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/Home/link)
+
+   *  [ActivationService](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/Home/link)
+
+   *  [Validation Mechanism](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/Home/link)
+
+   *  [TokenCiphering](https://github.com/Aligheri/jwt-owasp-based-starter/wiki/Home/link)
